@@ -19,6 +19,17 @@ flowchart TD
 - The firmware smooths sensor readings before updating the state.
 - A buzzer and Blynk notifications report a change in condition. The firmware pairs that alert with motor-control output for the demonstrator.
 
+## Components
+
+| Component | Use | Verified model or detail |
+| --- | --- | --- |
+| ESP32 DevKit | Samples smoke-sensor voltage and controls prototype outputs | PlatformIO esp32dev target. |
+| Analog smoke sensor module | Reports the sensor response to the controller | Analog input in code. Exact sensor model is undocumented. |
+| 16 × 2 character LCD | Shows normal and alert states | I²C address 0x27. |
+| Buzzer | Provides a local audible alert | Single controller output. |
+| Bench motor and driver | Demonstrates a response to the alert state | Two driver logic inputs in the sketch. |
+| Blynk | Provides optional prototype alert and status integration | Requires the builder's own configuration. |
+
 ## Pin assignments
 
 | Board | Signal | Pin | Notes |
@@ -38,3 +49,20 @@ flowchart TD
 
 - Pin reference: src/main.cpp, SHA-256 prefix d52b2bcd6237. Its display is a 16×2 I²C LCD at 0x27 using the default board bus. Bus GPIOs are not explicitly configured.
 - Original firmware requires project-specific connectivity settings. No raw network configuration is included.
+
+## Release notes
+
+- Prototype logic and bench motor outputs are documented. The project record does not establish suitability for real vehicle use.
+- The example firmware configuration contains placeholders. To test network alerts, copy include/project_config.example.h to include/project_config.h and enter credentials for your own demo setup.
+
+## Source files
+
+- [source/firmware/.gitignore](source/firmware/.gitignore)
+- [source/firmware/include/project_config.example.h](source/firmware/include/project_config.example.h)
+- [source/firmware/platformio.ini](source/firmware/platformio.ini)
+- [source/firmware/src/main.cpp](source/firmware/src/main.cpp)
+
+## Project images
+
+![Still from the original bench demonstration showing the sensor, prototype motor, and status LCD.](assets/docs/smoke-alert-demo-frame.webp)
+*Still from the original bench demonstration showing the sensor, prototype motor, and status LCD.*
