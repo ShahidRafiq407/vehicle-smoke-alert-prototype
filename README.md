@@ -2,7 +2,7 @@
 
 An embedded demonstrator that tracks smoke-sensor readings, shows the current condition on an LCD, and signals an alert when the measurement crosses a threshold.
 
-**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Vehicle Smoke Alert Prototype guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/vehicle-smoke-alert-prototype/).
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Vehicle Smoke Alert Prototype guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/vehicle-smoke-detector/).
 
 **Stage** · Prototype firmware
 
