@@ -2,6 +2,8 @@
 
 An embedded demonstrator that tracks smoke-sensor readings, shows the current condition on an LCD, and signals an alert when the measurement crosses a threshold.
 
+**Full build guide:** wiring, parts list, firmware notes and bench photos are in the [complete Vehicle Smoke Alert Prototype guide on SMB Robotics](https://smbrobotic.com/robotics-build-guides/vehicle-smoke-alert-prototype/).
+
 **Stage** · Prototype firmware
 
 ## System overview
@@ -66,3 +68,7 @@ flowchart TD
 
 ![Still from the original bench demonstration showing the sensor, prototype motor, and status LCD.](assets/docs/smoke-alert-demo-frame.webp)
 *Still from the original bench demonstration showing the sensor, prototype motor, and status LCD.*
+
+## Built by SMB Robotics
+
+This project was built and tested by [SMB Robotics](https://smbrobotic.com/), an engineering team in Pakistan. Browse more open builds in our [ESP32 project ideas we have actually built](https://smbrobotic.com/esp32-project-ideas/). Need a custom version? See our [custom robotics services](https://smbrobotic.com/custom-robotics-services/) and [custom PCB design services](https://smbrobotic.com/custom-pcb-design-services/).
